@@ -1,0 +1,37 @@
+# AWS credentials and local configuration
+.aws/
+.aws-sso/
+credentials
+config
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+
+# Local lab context and potentially account-specific JSON
+simulation-context.json
+mismatch-context.json
+trust-policy.json
+session-policy.json
+bucket-policy.json
+*-local.json
+local-config.*
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
